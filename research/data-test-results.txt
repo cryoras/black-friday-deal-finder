@@ -1,0 +1,7 @@
+PASS 30 unique deals, six stores, eight categories
+PASS all price pairs, source metadata and HTTPS retailer domains
+PASS search is case-insensitive and supports multiple words
+PASS combined category, store, search and discount filters
+PASS five sort modes, stable ties and no source mutation
+PASS static source has no external asset loading or active network APIs
+PASS app and index fit competition size caps

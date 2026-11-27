@@ -1,0 +1,7 @@
+/tmp/bf-out1: exit 1; buildDossier: screenshots/ holds no image: the first is the cover
+/tmp/bf-out2: exit 1; buildDossier: screenshots/ holds no image: the first is the cover
+Partial output diff exit: 0; no differences in copied site trees; dossier missing in both
+Full determinism check: BLOCKED, no dossier or screenshots
+App: 7 files; 42045 file bytes
+index.html: 3699 bytes
+Screenshots: 0; image sizes and visual QA unavailable

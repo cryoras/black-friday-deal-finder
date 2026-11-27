@@ -1,0 +1,15 @@
+PASS initial list renders all 30 cards (>20)
+PASS every card has prices, store link, verdict, checked time and source
+PASS search reduces the list to exact matching records
+PASS category chips filter and expose selected state
+PASS store filter returns only Best Buy records
+PASS minimum discount combines with store filter
+PASS category, query, store and minimum discount combine
+PASS all five sort modes produce exact expected order
+PASS empty state and clear filters work
+PASS detail route shows full price, checked time, verdict and source
+PASS invalid detail has a useful return link
+PASS phone layout fits 390px without page overflow
+PASS pure filters and sorts preserve source array
+PASS zero external network requests
+PASS zero console or page errors

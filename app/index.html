@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FBF5E9">
+  <meta name="description" content="The Price Ledger: a carefully sourced edition of Black Friday deals, with clear reference prices and honest verdicts.">
+  <title>The Price Ledger — Black Friday Edition</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to deals</a>
+  <div class="paper">
+    <header>
+      <div class="edition-line"><span>VOL. 01 / THE BLACK FRIDAY EDITION</span><span>FRIDAY, 27 NOVEMBER 2026</span><a href="#method">OUR METHOD ↓</a></div>
+      <div class="masthead"><a href="#/">The Price Ledger<span class="masthead-dot">.</span></a><span class="seal">PRICES CHECKED<br><b>27 NOV ’26</b></span></div>
+      <div class="strapline"><span>A little scrutiny. A better bargain.</span><span>U.S. STORES · ALL PRICES IN USD</span></div>
+    </header>
+    <main id="content" tabindex="-1">
+      <section class="intro"><div><p class="eyebrow red">BLACK FRIDAY / CYBER MONDAY 2026</p><h1>Good prices. With receipts.</h1><p>Thirty offers, six stores. Every saving has a source.</p></div><div id="stats" class="stats" aria-label="Ledger statistics"></div></section>
+      <section id="finder" aria-label="Find a deal">
+        <form id="filters" role="search">
+          <div class="filter-line"><label class="search-label">SEARCH THE LEDGER<input id="search" type="search" placeholder="Try Sony, LEGO, headphones…" autocomplete="off"></label><label>STORE<select id="store"><option value="">All stores</option></select></label><label>MIN. DISCOUNT<select id="min-discount"><option value="0">Any discount</option><option value="25">25% or more</option><option value="40">40% or more</option><option value="50">50% or more</option><option value="60">60% or more</option></select></label><label>SORT BY<select id="sort"><option value="verdict">Best verdict first</option><option value="discount">Biggest % off</option><option value="price">Price: low to high</option><option value="savings">Biggest $ saving</option><option value="newest">Recently checked</option></select></label></div>
+          <div id="categories" class="categories" role="group" aria-label="Category"></div>
+        </form>
+        <div class="results-bar"><h2>Today's ledger <span id="count" role="status" aria-live="polite"></span></h2><button type="button" id="reset">Clear filters ↺</button><span class="verified">✓ Sources checked today</span></div>
+        <div id="active-filters"></div><div id="deals" class="deals"></div>
+      </section>
+      <section id="detail" hidden></section>
+    </main>
+    <footer id="method"><div><p class="eyebrow">A NOTE FROM THE LEDGER</p><h2>How we checked.</h2><p>Every price was read on 27 November 2026 at the store or in a named deals source. Research completed at 14:47 WIB (07:47 UTC). Each price file links to that evidence. Amazon prices are reported by TechRadar; selected Walmart offers use Kiplinger. The rest use retailer pages.</p></div><div><h3>The small print matters.</h3><p>Discounts are rounded from the two displayed prices. A list price or comparable value is a reference, not proof of a normal selling price. TRUE LOW means a named source reports a record; other verdicts describe the saving only. Nike prices exclude extra coupon savings. Stock, variants, shipping and tax can change the total.</p><p class="footer-signoff">THE PRICE LEDGER · STATIC EDITION · NO TRACKING</p></div></footer>
+  </div>
+</body>
+</html>

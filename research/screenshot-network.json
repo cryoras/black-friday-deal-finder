@@ -1,0 +1,14 @@
+{
+  "mode": "HTTP static server",
+  "requests": [
+    "http://localhost:8093/",
+    "http://localhost:8093/style.css",
+    "http://localhost:8093/main.js",
+    "http://localhost:8093/deals.js",
+    "http://localhost:8093/filters.js",
+    "http://localhost:8093/views.js",
+    "http://localhost:8093/verdict.js"
+  ],
+  "external": [],
+  "consoleErrors": []
+}

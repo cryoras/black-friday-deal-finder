@@ -1,0 +1,6 @@
+[
+  {"file":"1-deals.jpg","path":"#/","viewport":{"width":1280,"height":800}},
+  {"file":"2-filtered.jpg","path":"#/","viewport":{"width":1280,"height":800},"filters":{"category":"Audio","minDiscount":40}},
+  {"file":"3-deal.jpg","path":"#/deal/beats-studio-pro","viewport":{"width":1280,"height":800}},
+  {"file":"4-phone.jpg","path":"#/","viewport":{"width":390,"height":844}}
+]
