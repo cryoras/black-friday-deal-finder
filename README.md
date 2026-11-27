@@ -1,12 +1,12 @@
 # The Price Ledger
 
-![Vanilla JavaScript](https://img.shields.io/badge/Vanilla-JavaScript-B7791F)
-![Local assets](https://img.shields.io/badge/External_asset_requests-zero-1E6B3A)
-![MIT license](https://img.shields.io/badge/License-MIT-191512)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/cryoras/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/cryoras/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A newspaper-inspired Black Friday and Cyber Monday 2026 deal ledger. Thirty offers across six stores and eight departments, with search, combined category/store/discount filters, five sorting options, and an evidence file for every deal. All prices are USD.
 
-Entry for https://make.fun/bounty/black-friday-deal-finder-01 — prepared for coordinator review; not submitted by this project.
+Entry for [the make.fun black-friday-deal-finder-01 bounty](https://make.fun/bounty/black-friday-deal-finder-01).
 
 **Verification status (27 Nov 2026, ~15:00 WIB): complete.** All 21 Playwright browser checks pass
 (search, every filter, all five sorts, detail routes, phone layout, zero external requests, zero
